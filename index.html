@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment Project</title>
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+
+    <!-- ================= FORTUNE GENERATOR ================= -->
+    <section>
+        <h2>FORTUNE GENERATOR</h2>
+        <div id="fortune-section">
+            <div id="fortune-box">
+                <p id="fortune-text"></p>
+            </div>
+            <div id="buttons">
+                <button onclick="changeStyle(1)">Button 1</button>
+                <button onclick="changeStyle(2)">Button 2</button>
+                <button onclick="changeStyle(3)">Button 3</button>
+                <button onclick="changeStyle(4)">Button 4</button>
+                <button onclick="nextFortune()">Next Fortune</button>
+            </div>
+        </div>
+    </section>
+    <hr>
+
+    <!-- ================= STOPWATCH ================= -->
+    <section>
+        <h2>STOPWATCH</h2>
+        <div id="stopwatch">
+            <span id="time">0</span> seconds
+        </div>
+        <div id="stopwatch-buttons">
+            <button id="start">Start</button>
+            <button id="stop">Stop</button>
+            <button id="reset">Reset</button>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- ================= TO-DO LIST ================= -->
+    <section>
+        <h2>MY TO-DO LIST</h2>
+        <div id="todo-app">
+            <input type="text" id="task-input" placeholder="Enter a new task">
+            <button id="add-task">Add Task</button>
+            <ul id="task-list"></ul>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 Tanun Shahadat</p>
+    </footer>
+    <!-- JavaScript Files -->
+    <script src="script.js"></script>
+</body>
+</html>
