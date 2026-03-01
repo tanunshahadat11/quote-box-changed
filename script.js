@@ -79,7 +79,7 @@ startBtn.addEventListener('click', () => {
                 clearInterval(timer);
                 timer = null;
                 stopwatchBox.classList.add('full-time');
-                alert("Time's up! 30 seconds reached."); 
+                alert("30 seconds reached."); 
             }
             timeDisplay.textContent = time;
         }, 1000);
@@ -96,7 +96,6 @@ resetBtn.addEventListener('click', () => {
     timeDisplay.textContent = time;
     stopwatchBox.classList.remove('full-time');
 });
-
 
 /* ================= TO-DO LIST ================= */
 
@@ -145,4 +144,5 @@ addTaskBtn.addEventListener('click', () => {
         taskInput.value = '';
     }
 });
+
 renderTasks();
